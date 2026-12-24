@@ -1,0 +1,1 @@
+var e=[`leaf`,`flower`,`house`,`nest`,`lantern`,`path`,`bell`,`chime`,`bud`],t=(e,t)=>`dec3_year_${e}_${t}`,n=e=>e.startsWith(`dec3_year_`),r={leaf:`#8cc152`,flower:`#ee9fb0`,house:`#ec8a6b`,nest:`#e8ad45`,lantern:`#f7a35f`,path:`#62b3bd`,bell:`#e3bd46`,chime:`#b296d8`,bud:`#f4ead2`};export{t as i,r as n,n as r,e as t};
